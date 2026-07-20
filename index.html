@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AI副業 いま始めるならTOP3 ｜ 無料特典</title>
+<style>
+:root{
+  --paper:#F7F6F3; --paper-2:#FFFFFF; --paper-deep:#EFEDE7;
+  --ink:#1B1B22;   --ink-2:#56555F;  --line:#E4E1DA; --line-soft:#EFEDE7;
+  --indigo:#4F46E5; --indigo-text:#3A32B0; --indigo-wash:#ECEBFB; --indigo-deep:#201C56;
+  --rose:#E11D48;   --rose-text:#B01238; --rose-wash:#FCE7EC;   --rose-deep:#5E0F22;
+  --ink-on-dark:#DDDBF4; --eyebrow-on-dark:#C7C5EE;
+  --sans:"Hiragino Kaku Gothic ProN","Hiragino Kaku Gothic Pro","ヒラギノ角ゴシック","Hiragino Sans","Yu Gothic Medium","YuGothic","Meiryo",system-ui,sans-serif;
+  --shadow:0 20px 50px -26px rgba(32,28,86,.18);
+}
+
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{-webkit-text-size-adjust:100%;background:var(--paper);}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-weight:400;
+  font-size:16px;line-height:1.9;letter-spacing:.02em;
+  font-feature-settings:"palt" 1;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  word-break:keep-all;overflow-wrap:break-word;
+}
+.page{max-width:452px;margin:0 auto;background:var(--paper-2);box-shadow:var(--shadow);overflow:hidden;}
+
+.progress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,var(--indigo),var(--rose));z-index:50;transition:width .12s linear;}
+
+.block{padding:52px 24px;}
+.block--tight{padding:36px 24px;}
+.block.dark{background:var(--indigo-deep);color:#FFFFFF;}
+.block.dark .h-sec{color:#FFFFFF;}
+.block.dark .body-p{color:var(--ink-on-dark);}
+.block.dark .eyebrow{color:var(--eyebrow-on-dark);}
+.block.dark .eyebrow::before{background:var(--eyebrow-on-dark);}
+.divider{height:1px;background:var(--line-soft);margin:0 24px;}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.24em;color:var(--indigo-text);margin:0 0 14px;}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--indigo);flex:0 0 auto;}
+
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:.01em;font-feature-settings:"palt" 1;}
+.h-hero{font-size:28px;line-height:1.5;font-weight:600;color:var(--ink);}
+.h-hero .u{background:linear-gradient(transparent 62%, rgba(225,29,72,.22) 62%);padding:0 .04em;}
+.h-sec{font-size:22px;line-height:1.55;color:var(--ink);}
+.h-sub{font-size:17px;line-height:1.65;color:var(--ink);font-weight:600;margin-top:14px;}
+p{margin:0;}
+.lead{margin-top:14px;font-size:15px;color:var(--ink-2);line-height:1.9;}
+.body-p{margin-top:10px;font-size:14.5px;color:var(--ink-2);line-height:1.9;}
+.body-p + .body-p{margin-top:8px;}
+.fine{font-size:12.5px;color:var(--ink-2);line-height:1.85;}
+
+.reveal{opacity:0;transform:translateY(10px);transition:opacity .55s ease, transform .55s ease;}
+.reveal.is-in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+}
+
+.cover{padding:56px 24px 40px;background:linear-gradient(180deg,var(--rose-wash) 0%,var(--paper-2) 100%);position:relative;overflow:hidden;}
+.cover .h-hero{color:var(--ink);}
+.cover-sub{margin-top:20px;font-size:14.5px;line-height:1.95;color:var(--ink-2);}
+.cover-tags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px;}
+.cover-tag{font-size:12px;letter-spacing:.08em;color:var(--rose-text);font-weight:600;background:var(--paper-2);border:1px solid var(--rose);padding:6px 14px;border-radius:20px;}
+.cover-fine{display:block;margin-top:14px;font-size:12px;letter-spacing:.06em;color:var(--ink-2);}
+.cover-figure{margin-top:26px;}
+.cover-figure svg{width:100%;height:auto;display:block;}
+
+.fig{margin-top:20px;}
+.fig svg{width:100%;height:auto;display:block;}
+.fig-frame{border:1px solid var(--line);border-radius:12px;background:var(--paper-2);padding:14px;}
+figcaption{margin-top:10px;font-size:12.5px;color:var(--ink-2);line-height:1.75;text-align:center;}
+.deco{margin-top:14px;}
+.deco svg{width:100%;height:auto;display:block;}
+
+/* === 特典②専用: 表彰台/大メダル型ランクカード === */
+.rank-block{margin-top:20px;}
+.medal-hero{margin:0 auto;max-width:280px;}
+.medal-hero svg{width:100%;height:auto;display:block;}
+.rank-headline{margin-top:18px;text-align:center;}
+.rank-order{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.18em;color:var(--indigo-text);padding:4px 14px;border:1px solid var(--indigo);border-radius:20px;}
+.rank-order.hi{color:var(--rose-text);border-color:var(--rose);}
+.rank-name{margin-top:14px;font-size:22px;font-weight:700;line-height:1.5;color:var(--ink);text-align:center;}
+.rank-name.hi{color:var(--rose-text);}
+.rank-line{margin-top:12px;text-align:center;font-size:14px;color:var(--ink-2);line-height:1.85;}
+
+.rank-card{margin-top:22px;border:1px solid var(--line);border-radius:14px;background:var(--paper-2);padding:22px 20px;}
+.rank-card.top1{border:2px solid var(--rose);background:linear-gradient(180deg,var(--rose-wash) 0%,var(--paper-2) 60%);}
+.rank-section-t{margin-top:20px;font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--indigo-text);}
+.rank-card.top1 .rank-section-t{color:var(--rose-text);}
+.rank-card .rank-section-t:first-child{margin-top:0;}
+
+.steps{margin-top:14px;position:relative;}
+.step{position:relative;display:flex;gap:14px;padding:0 0 22px 0;}
+.step:last-child{padding-bottom:0;}
+.step-no{flex:0 0 34px;height:34px;border-radius:50%;background:var(--indigo);color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;z-index:2;position:relative;}
+.rank-card.top1 .step-no{background:var(--rose);}
+.step-body{flex:1;min-width:0;padding-top:3px;}
+.step-t{font-size:14.5px;font-weight:600;line-height:1.65;color:var(--ink);}
+.step-d{font-size:13px;color:var(--ink-2);margin-top:6px;line-height:1.85;}
+.step:not(:last-child)::after{content:"";position:absolute;left:16px;top:34px;bottom:6px;width:2px;background:var(--indigo-wash);}
+.rank-card.top1 .step:not(:last-child)::after{background:var(--rose-wash);}
+
+.who-note{margin-top:18px;display:grid;gap:10px;}
+.wn{border:1px solid var(--line);border-radius:10px;padding:14px 15px;background:var(--paper);}
+.wn .k{font-size:12px;letter-spacing:.1em;font-weight:700;color:var(--indigo-text);}
+.wn.b .k{color:var(--rose-text);}
+.wn .v{margin-top:6px;font-size:13.5px;color:var(--ink);line-height:1.75;}
+.rank-summary{margin-top:16px;padding:14px 16px;border-left:3px solid var(--indigo);background:var(--indigo-wash);border-radius:0 8px 8px 0;font-size:13.5px;color:var(--indigo-text);font-weight:600;line-height:1.8;}
+.rank-card.top1 .rank-summary{border-left-color:var(--rose);background:var(--rose-wash);color:var(--rose-text);}
+
+.cmp{margin-top:14px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper-2);}
+.cmp-row{display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;}
+.cmp-row + .cmp-row{border-top:1px solid var(--line-soft);}
+.cmp-cell{padding:12px 6px;font-size:12.5px;line-height:1.55;text-align:center;color:var(--ink);min-width:0;font-weight:600;}
+.cmp-cell.k{background:var(--paper);color:var(--ink-2);font-weight:700;text-align:left;padding-left:12px;font-size:12.5px;}
+.cmp-row.head .cmp-cell{background:var(--indigo-wash);color:var(--indigo-text);font-weight:700;font-size:12.5px;padding:12px 4px;}
+.cmp-row.head .cmp-cell.k{background:var(--indigo-deep);color:#FFFFFF;}
+.cmp-cell .badge{display:inline-block;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:700;}
+.cmp-cell .badge.low{background:var(--indigo-wash);color:var(--indigo-text);}
+.cmp-cell .badge.mid{background:var(--indigo-wash);color:var(--indigo-text);}
+.cmp-cell .badge.hi{background:var(--rose-wash);color:var(--rose-text);}
+@media (max-width:360px){
+  .cmp-row{grid-template-columns:1fr;}
+  .cmp-cell{text-align:left;padding:8px 14px;}
+  .cmp-cell.k{background:var(--indigo-wash);color:var(--indigo-text);padding:10px 14px;}
+  .cmp-row.head{display:none;}
+  .block{padding:44px 16px;}
+  .block--tight{padding:32px 16px;}
+  .cover{padding:48px 16px 36px;}
+  .caution{padding:16px 14px;}
+  .caution-list li{gap:8px;font-size:12.5px;}
+  .caution-list .cli{flex:0 0 18px;height:18px;font-size:12px;}
+  .cta{padding:24px 16px;}
+  .rank-card{padding:20px 14px;}
+  .wn{padding:12px 12px;}
+  details.faq summary{padding:12px 12px;gap:10px;}
+  details.faq .a{padding:0 12px 14px 44px;}
+  footer{padding:24px 16px 32px;}
+}
+
+details.faq{margin-top:12px;border:1px solid var(--line);border-radius:10px;background:var(--paper-2);overflow:hidden;}
+details.faq + details.faq{margin-top:10px;}
+details.faq summary{list-style:none;cursor:pointer;padding:14px 16px;font-size:14px;font-weight:600;color:var(--ink);display:flex;gap:12px;align-items:flex-start;line-height:1.65;}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary .q{flex:0 0 24px;height:24px;border-radius:50%;background:var(--indigo);color:#FFFFFF;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px;}
+details.faq summary .qt{flex:1;min-width:0;}
+details.faq summary .mk{flex:0 0 18px;color:var(--indigo-text);font-size:18px;line-height:1;margin-top:3px;text-align:right;transition:transform .2s;font-weight:700;}
+details.faq[open] summary .mk{transform:rotate(45deg);}
+details.faq .a{padding:0 16px 16px 52px;font-size:13.5px;color:var(--ink-2);line-height:1.9;}
+
+.caution{margin-top:22px;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:20px 18px;}
+.caution-fig{display:flex;justify-content:center;margin-bottom:10px;}
+.caution-fig svg{width:78%;max-width:260px;height:auto;display:block;}
+.caution-list{margin:6px 0 0 0;padding:0;list-style:none;display:grid;gap:10px;}
+.caution-list li{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink-2);line-height:1.85;}
+.caution-list .cli{flex:0 0 20px;height:20px;border-radius:5px;background:var(--indigo);color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;margin-top:2px;}
+.caution-list .clt{flex:1;min-width:0;}
+
+.cta{margin-top:22px;background:var(--rose-wash);border:1px solid var(--rose);border-radius:14px;padding:28px 22px;text-align:center;}
+.cta-t{font-size:19px;font-weight:700;color:var(--ink);line-height:1.55;}
+.cta-p{margin-top:12px;font-size:13.5px;color:var(--ink-2);line-height:1.9;}
+.cta-fig{margin:16px auto 4px;max-width:220px;}
+.cta-fig svg{width:100%;height:auto;display:block;}
+.cta-btn{display:inline-block;margin-top:18px;background:var(--rose);color:#FFFFFF;font-size:15px;font-weight:700;padding:14px 34px;border-radius:999px;text-decoration:none;letter-spacing:.06em;box-shadow:0 12px 24px -12px rgba(225,29,72,.55);}
+.cta-name{display:block;margin-top:16px;font-size:12px;color:var(--ink-2);letter-spacing:.06em;}
+
+footer{padding:28px 24px 40px;text-align:center;font-size:12px;color:var(--ink-2);line-height:1.9;background:var(--paper-deep);}
+
+.nowrap{white-space:nowrap;}
+</style>
+</head>
+<body>
+
+<div class="progress" id="prog" aria-hidden="true"></div>
+
+<div class="page">
+
+<!-- ============ 表紙 ============ -->
+<section class="cover" id="cover">
+  <p class="eyebrow">無料特典</p>
+  <h1 class="h-hero">AI副業<wbr> いま始めるなら<br><span class="u">TOP3</span></h1>
+  <p class="cover-sub">未経験からでも。<wbr>AIを使って<wbr>今すぐ乗れる副業を、<wbr>順位で<wbr>解説します。</p>
+  <div class="cover-tags">
+    <span class="cover-tag">読了 約5分</span>
+    <span class="cover-tag">図解15点</span>
+  </div>
+  <span class="cover-fine">個人差が<wbr>あります／<wbr>2026年7月時点の情報</span>
+  <div class="cover-figure">
+    <svg viewBox="0 0 452 260" role="img" aria-label="1位・2位・3位の表彰台" xmlns="http://www.w3.org/2000/svg">
+      <title>表彰台と順位</title>
+      <defs>
+        <linearGradient id="gPodium" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#FCE7EC"/>
+          <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <rect x="0" y="0" width="452" height="260" fill="url(#gPodium)"/>
+      <line x1="0" y1="238" x2="452" y2="238" stroke="#E4E1DA" stroke-width="1"/>
+      <!-- 2位台 -->
+      <rect x="60" y="150" width="110" height="88" rx="4" fill="#ECEBFB" stroke="#4F46E5" stroke-width="1.6"/>
+      <text x="115" y="204" text-anchor="middle" font-size="26" font-weight="700" fill="#3A32B0">2</text>
+      <!-- 1位台 -->
+      <rect x="171" y="106" width="110" height="132" rx="4" fill="#FCE7EC" stroke="#E11D48" stroke-width="2"/>
+      <text x="226" y="184" text-anchor="middle" font-size="34" font-weight="700" fill="#B01238">1</text>
+      <!-- 3位台 -->
+      <rect x="282" y="176" width="110" height="62" rx="4" fill="#ECEBFB" stroke="#4F46E5" stroke-width="1.6" opacity=".85"/>
+      <text x="337" y="216" text-anchor="middle" font-size="22" font-weight="700" fill="#3A32B0">3</text>
+      <!-- 1位メダル装飾（抽象幾何のみ） -->
+      <circle cx="226" cy="70" r="30" fill="#E11D48"/>
+      <circle cx="226" cy="70" r="20" fill="#FCE7EC" stroke="#B01238" stroke-width="2"/>
+      <path d="M212,90 L204,120 L220,110 L226,124 L232,110 L248,120 L240,90 Z" fill="#E11D48" opacity=".7"/>
+      <text x="226" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#B01238">1</text>
+    </svg>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ 導入：選び方 ============ -->
+<section class="block block--tight reveal" id="intro">
+  <p class="eyebrow">はじめに</p>
+  <h2 class="h-sec">まず「今の自分」に<wbr>近い方を<wbr>選ぶ</h2>
+  <p class="lead">性質のちがう<wbr>3つを、<wbr>順位で<wbr>紹介します。<wbr>先に<wbr>「今月から現金がほしい」か<wbr>「コツコツ資産化したい」かで<wbr>方向を<wbr>決めましょう。</p>
+  <figure class="fig fig-frame">
+    <svg viewBox="0 0 452 300" role="img" aria-label="現金派とコツコツ派で選ぶ分岐フロー" xmlns="http://www.w3.org/2000/svg">
+      <title>選び方の分岐フロー</title>
+      <defs>
+        <marker id="mIntro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+          <path d="M0,0 L10,5 L0,10 Z" fill="#4F46E5"/>
+        </marker>
+        <marker id="mIntroR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+          <path d="M0,0 L10,5 L0,10 Z" fill="#E11D48"/>
+        </marker>
+      </defs>
+      <!-- 起点 -->
+      <rect x="136" y="16" width="180" height="56" rx="12" fill="#FCE7EC" stroke="#E11D48" stroke-width="1.8"/>
+      <text x="226" y="40" text-anchor="middle" font-size="14" font-weight="700" fill="#B01238">まず自分に</text>
+      <text x="226" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#B01238">近いのはどっち？</text>
+      <!-- 左枝：現金派 -->
+      <path d="M180,72 C140,100 100,110 96,132" stroke="#E11D48" stroke-width="2" fill="none" marker-end="url(#mIntroR)"/>
+      <rect x="18" y="132" width="156" height="54" rx="10" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.6"/>
+      <text x="96" y="154" text-anchor="middle" font-size="13" font-weight="700" fill="#B01238">今月から</text>
+      <text x="96" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#B01238">現金がほしい</text>
+      <path d="M96,190 L96,220" stroke="#E11D48" stroke-width="2" marker-end="url(#mIntroR)"/>
+      <rect x="18" y="222" width="156" height="60" rx="10" fill="#FCE7EC" stroke="#E11D48" stroke-width="1.6"/>
+      <text x="96" y="246" text-anchor="middle" font-size="14" font-weight="700" fill="#B01238">→ 運用代行</text>
+      <text x="96" y="266" text-anchor="middle" font-size="12" font-weight="700" fill="#B01238">（TOP3）</text>
+      <!-- 右枝：コツコツ派 -->
+      <path d="M272,72 C312,100 352,110 356,132" stroke="#4F46E5" stroke-width="2" fill="none" marker-end="url(#mIntro)"/>
+      <rect x="278" y="132" width="156" height="54" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.6"/>
+      <text x="356" y="154" text-anchor="middle" font-size="13" font-weight="700" fill="#3A32B0">コツコツ</text>
+      <text x="356" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#3A32B0">資産化したい</text>
+      <path d="M356,190 L356,220" stroke="#4F46E5" stroke-width="2" marker-end="url(#mIntro)"/>
+      <rect x="278" y="222" width="156" height="60" rx="10" fill="#ECEBFB" stroke="#4F46E5" stroke-width="1.6"/>
+      <text x="356" y="246" text-anchor="middle" font-size="14" font-weight="700" fill="#3A32B0">→ アフィリ/販売</text>
+      <text x="356" y="266" text-anchor="middle" font-size="12" font-weight="700" fill="#3A32B0">（TOP1/TOP2）</text>
+    </svg>
+    <figcaption>まず<wbr>方向を決めて、<wbr>該当する順位から<wbr>読み進めてください</figcaption>
+  </figure>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ TOP1 ============ -->
+<section class="block reveal" id="top1">
+  <p class="eyebrow">TOP 1</p>
+  <div class="rank-block">
+    <div class="medal-hero">
+      <svg viewBox="0 0 280 260" role="img" aria-label="1位の大メダル" xmlns="http://www.w3.org/2000/svg">
+        <title>TOP1メダル</title>
+        <!-- リボン（抽象幾何のみ） -->
+        <path d="M100,10 L140,110 L180,10 Z" fill="#E11D48" opacity=".22"/>
+        <path d="M100,10 L140,110 L120,10 Z" fill="#E11D48" opacity=".55"/>
+        <path d="M180,10 L140,110 L160,10 Z" fill="#E11D48" opacity=".55"/>
+        <!-- メダル本体 -->
+        <circle cx="140" cy="160" r="86" fill="#E11D48"/>
+        <circle cx="140" cy="160" r="72" fill="#FCE7EC" stroke="#B01238" stroke-width="2.4"/>
+        <circle cx="140" cy="160" r="60" fill="none" stroke="#E11D48" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <text x="140" y="176" text-anchor="middle" font-size="60" font-weight="700" fill="#B01238">1</text>
+      </svg>
+    </div>
+    <div class="rank-headline">
+      <span class="rank-order hi">総合1位</span>
+      <h3 class="rank-name hi">AI×アフィリエイト</h3>
+      <p class="rank-line">低リスク・<wbr>青天井・<wbr>AIとの相性が<wbr>抜群。<wbr>総合力で<wbr>1位です。</p>
+    </div>
+
+    <div class="rank-card top1">
+      <p class="rank-section-t">仕組み</p>
+      <p class="body-p">発信を見た人が、<wbr>あなたのリンクから<wbr>商品を<wbr>買うと<wbr>成果報酬が<wbr>入ります。<wbr>在庫も<wbr>仕入れも<wbr>いりません。</p>
+      <figure class="fig fig-frame">
+        <svg viewBox="0 0 452 140" role="img" aria-label="発信からリンク・購入・報酬までの導線" xmlns="http://www.w3.org/2000/svg">
+          <title>AI×アフィリの収益モデル</title>
+          <defs>
+            <marker id="mB1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M0,0 L10,5 L0,10 Z" fill="#E11D48"/>
+            </marker>
+          </defs>
+          <g><circle cx="56" cy="70" r="34" fill="#FCE7EC" stroke="#E11D48" stroke-width="1.6"/><text x="56" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#B01238">発信</text></g>
+          <path d="M96,70 L140,70" stroke="#E11D48" stroke-width="2.5" marker-end="url(#mB1)"/>
+          <g><circle cx="176" cy="70" r="34" fill="#FCE7EC" stroke="#E11D48" stroke-width="1.6"/><text x="176" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#B01238">リンク</text></g>
+          <path d="M216,70 L260,70" stroke="#E11D48" stroke-width="2.5" marker-end="url(#mB1)"/>
+          <g><circle cx="296" cy="70" r="34" fill="#FCE7EC" stroke="#E11D48" stroke-width="1.6"/><text x="296" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#B01238">購入</text></g>
+          <path d="M336,70 L380,70" stroke="#E11D48" stroke-width="2.5" marker-end="url(#mB1)"/>
+          <g><circle cx="416" cy="70" r="34" fill="#E11D48"/><text x="416" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">報酬</text></g>
+        </svg>
+        <figcaption>AIが<wbr>下地を作り、<wbr>あなたのリンクから<wbr>成果が<wbr>積み上がる</figcaption>
+      </figure>
+
+      <p class="rank-section-t">AIの使いどころ</p>
+      <p class="body-p">ジャンル選び・<wbr>記事構成・<wbr>動画台本・<wbr>サムネ案まで、<wbr>AIが<wbr>下地を作って<wbr>くれます。</p>
+
+      <p class="rank-section-t">どこで発信するか</p>
+      <p class="body-p">ブログ・<wbr>X・<wbr>インスタ・<wbr>ショート動画など、<wbr>発信の場は<wbr>自由に<wbr>選べます。</p>
+
+      <p class="rank-section-t">3ステップ</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-no">1</div>
+          <div class="step-body">
+            <div class="step-t">ジャンルと<wbr>商材を<wbr>決める</div>
+            <div class="step-d">扱う商品と<wbr>紹介先を<wbr>1つに絞る。</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">2</div>
+          <div class="step-body">
+            <div class="step-t">AIで<wbr>発信を<wbr>量産する</div>
+            <div class="step-d">構成と下書きを<wbr>AIに<wbr>任せる。</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">3</div>
+          <div class="step-body">
+            <div class="step-t">数字を見て<wbr>改善する</div>
+            <div class="step-d">伸びた型を<wbr>繰り返す。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="who-note">
+        <div class="wn">
+          <div class="k">向く人</div>
+          <div class="v">コツコツ<wbr>積み上げられる人</div>
+        </div>
+        <div class="wn b">
+          <div class="k">注意</div>
+          <div class="v">成果は<wbr>積み上げ型。<wbr>すぐには<wbr>出ないことも<wbr>あります。</div>
+        </div>
+      </div>
+      <div class="rank-summary">低リスクで<wbr>青天井、<wbr>AIとの相性が<wbr>抜群。<wbr>総合力で<wbr>1位。</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ TOP2 ============ -->
+<section class="block reveal" id="top2">
+  <p class="eyebrow">TOP 2</p>
+  <div class="rank-block">
+    <div class="medal-hero">
+      <svg viewBox="0 0 280 260" role="img" aria-label="2位の大メダル" xmlns="http://www.w3.org/2000/svg">
+        <title>TOP2メダル</title>
+        <path d="M100,10 L140,110 L180,10 Z" fill="#4F46E5" opacity=".22"/>
+        <path d="M100,10 L140,110 L120,10 Z" fill="#4F46E5" opacity=".55"/>
+        <path d="M180,10 L140,110 L160,10 Z" fill="#4F46E5" opacity=".55"/>
+        <circle cx="140" cy="160" r="76" fill="#4F46E5"/>
+        <circle cx="140" cy="160" r="62" fill="#ECEBFB" stroke="#3A32B0" stroke-width="2.4"/>
+        <circle cx="140" cy="160" r="50" fill="none" stroke="#4F46E5" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <text x="140" y="176" text-anchor="middle" font-size="54" font-weight="700" fill="#3A32B0">2</text>
+      </svg>
+    </div>
+    <div class="rank-headline">
+      <span class="rank-order">総合2位</span>
+      <h3 class="rank-name">AI×コンテンツ販売</h3>
+      <p class="rank-line">一度作れば<wbr>売れ続ける、<wbr>資産になる<wbr>稼ぎ方です。</p>
+    </div>
+
+    <div class="rank-card">
+      <p class="rank-section-t">仕組み</p>
+      <p class="body-p">電子書籍<wbr>（Kindle）や<wbr>有料note・<wbr>Brainで、<wbr>自分の知識を<wbr>商品にして<wbr>売ります。</p>
+      <figure class="fig fig-frame">
+        <svg viewBox="0 0 452 180" role="img" aria-label="時間で積み上がるストック収益の階段" xmlns="http://www.w3.org/2000/svg">
+          <title>ストック収益の階段</title>
+          <line x1="30" y1="150" x2="422" y2="150" stroke="#E4E1DA" stroke-width="1"/>
+          <rect x="60" y="122" width="60" height="28" fill="#4F46E5" opacity=".38"/>
+          <rect x="130" y="96" width="60" height="54" fill="#4F46E5" opacity=".55"/>
+          <rect x="200" y="72" width="60" height="78" fill="#4F46E5" opacity=".7"/>
+          <rect x="270" y="50" width="60" height="100" fill="#4F46E5" opacity=".85"/>
+          <rect x="340" y="30" width="60" height="120" fill="#4F46E5"/>
+          <path d="M60,110 L400,25" stroke="#E11D48" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+          <text x="30" y="170" font-size="12" fill="#56555F">時間 →</text>
+          <text x="420" y="170" text-anchor="end" font-size="12" font-weight="700" fill="#3A32B0">積み上がる収益</text>
+        </svg>
+        <figcaption>作った資産が、<wbr>時間とともに<wbr>積み上がる</figcaption>
+      </figure>
+
+      <p class="rank-section-t">AIの使いどころ</p>
+      <p class="body-p">企画・<wbr>構成・<wbr>初稿・<wbr>表紙案づくりを、<wbr>AIが<wbr>一気に<wbr>短縮して<wbr>くれます。</p>
+
+      <p class="rank-section-t">3ステップ</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-no">1</div>
+          <div class="step-body">
+            <div class="step-t">悩みを<wbr>1つに絞る</div>
+            <div class="step-d">誰の何を<wbr>解決するか<wbr>決める。</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">2</div>
+          <div class="step-body">
+            <div class="step-t">AIで初稿→<wbr>自分で加筆</div>
+            <div class="step-d">体験と<wbr>裏取りは<wbr>自分で足す。</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">3</div>
+          <div class="step-body">
+            <div class="step-t">販売の場に<wbr>出す</div>
+            <div class="step-d">Kindleや<wbr>noteで<wbr>公開する。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="who-note">
+        <div class="wn">
+          <div class="k">向く人</div>
+          <div class="v">経験や知識を<wbr>言葉にできる人</div>
+        </div>
+        <div class="wn b">
+          <div class="k">注意</div>
+          <div class="v">AIの丸写しは<wbr>NG。<wbr>中身の正しさは<wbr>自分で<wbr>確かめます。</div>
+        </div>
+      </div>
+      <div class="rank-summary">作った知識が<wbr>「資産」になる。<wbr>ストック型の<wbr>稼ぎ方。</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ TOP3 ============ -->
+<section class="block reveal" id="top3">
+  <p class="eyebrow">TOP 3</p>
+  <div class="rank-block">
+    <div class="medal-hero">
+      <svg viewBox="0 0 280 260" role="img" aria-label="3位の大メダル" xmlns="http://www.w3.org/2000/svg">
+        <title>TOP3メダル</title>
+        <path d="M100,10 L140,110 L180,10 Z" fill="#4F46E5" opacity=".18"/>
+        <path d="M100,10 L140,110 L120,10 Z" fill="#4F46E5" opacity=".45"/>
+        <path d="M180,10 L140,110 L160,10 Z" fill="#4F46E5" opacity=".45"/>
+        <circle cx="140" cy="160" r="70" fill="#4F46E5" opacity=".85"/>
+        <circle cx="140" cy="160" r="56" fill="#ECEBFB" stroke="#3A32B0" stroke-width="2.4"/>
+        <circle cx="140" cy="160" r="44" fill="none" stroke="#4F46E5" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <text x="140" y="176" text-anchor="middle" font-size="50" font-weight="700" fill="#3A32B0">3</text>
+      </svg>
+    </div>
+    <div class="rank-headline">
+      <span class="rank-order">総合3位</span>
+      <h3 class="rank-name">AI×運用代行・受託</h3>
+      <p class="rank-line">今月から<wbr>現金がほしい人向けの、<wbr>即金性が<wbr>一番高い方法です。</p>
+    </div>
+
+    <div class="rank-card">
+      <p class="rank-section-t">仕組み</p>
+      <p class="body-p">ショート動画の編集・<wbr>SNS運用・<wbr>ライティングを、<wbr>企業や<wbr>個人から<wbr>受注します。<wbr>納品すれば<wbr>報酬が<wbr>入ります。</p>
+      <figure class="fig fig-frame">
+        <svg viewBox="0 0 452 140" role="img" aria-label="受注からAI制作・納品・報酬までの受注フロー" xmlns="http://www.w3.org/2000/svg">
+          <title>AI×代行の受注フロー</title>
+          <defs>
+            <marker id="mB3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,0 L10,5 L0,10 Z" fill="#4F46E5"/>
+            </marker>
+          </defs>
+          <g><circle cx="56" cy="70" r="34" fill="#ECEBFB" stroke="#4F46E5" stroke-width="1.6"/><text x="56" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#3A32B0">受注</text></g>
+          <path d="M96,70 L140,70" stroke="#4F46E5" stroke-width="4" marker-end="url(#mB3)"/>
+          <g>
+            <circle cx="176" cy="70" r="34" fill="#ECEBFB" stroke="#4F46E5" stroke-width="1.6"/>
+            <text x="176" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#3A32B0">AIで</text>
+            <text x="176" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#3A32B0">制作</text>
+          </g>
+          <path d="M216,70 L260,70" stroke="#4F46E5" stroke-width="4" marker-end="url(#mB3)"/>
+          <g><circle cx="296" cy="70" r="34" fill="#ECEBFB" stroke="#4F46E5" stroke-width="1.6"/><text x="296" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#3A32B0">納品</text></g>
+          <path d="M336,70 L380,70" stroke="#4F46E5" stroke-width="4" marker-end="url(#mB3)"/>
+          <g><circle cx="416" cy="70" r="34" fill="#4F46E5"/><text x="416" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">報酬</text></g>
+        </svg>
+        <figcaption>納品すれば、<wbr>その分だけ<wbr>現金が入る</figcaption>
+      </figure>
+
+      <p class="rank-section-t">AIの使いどころ</p>
+      <p class="body-p">AIで<wbr>作業を速くするほど、<wbr>同じ時間で<wbr>受けられる件数が<wbr>増えます。</p>
+
+      <p class="rank-section-t">3ステップ</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-no">1</div>
+          <div class="step-body">
+            <div class="step-t">できる作業を<wbr>1つ決める</div>
+            <div class="step-d">編集・<wbr>運用・<wbr>記事の<wbr>どれか。</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">2</div>
+          <div class="step-body">
+            <div class="step-t">実績を<wbr>1つ作る</div>
+            <div class="step-d">自分用に<wbr>作って<wbr>見せる。</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">3</div>
+          <div class="step-body">
+            <div class="step-t">受注する</div>
+            <div class="step-d">クラウドソーシングや<wbr>SNSで<wbr>募集。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="who-note">
+        <div class="wn">
+          <div class="k">向く人</div>
+          <div class="v">今すぐ<wbr>動ける・<wbr>手を動かせる人</div>
+        </div>
+        <div class="wn b">
+          <div class="k">注意</div>
+          <div class="v">時間の<wbr>切り売りに<wbr>なりがち。<wbr>慣れたら<wbr>仕組み化を<wbr>目指します。</div>
+        </div>
+      </div>
+      <div class="rank-summary">即金性が<wbr>一番高い。<wbr>今月からの<wbr>現金づくりに向く。</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ 早見比較表 ============ -->
+<section class="block reveal">
+  <p class="eyebrow">ひと目で比較</p>
+  <h3 class="h-sec">3つの副業 早見表</h3>
+  <p class="body-p">3副業を<wbr>5指標で<wbr>並べました。<wbr>自分に合う<wbr>1本を<wbr>選ぶ材料に。</p>
+  <figure class="fig">
+    <svg viewBox="0 0 452 60" role="img" aria-label="早見表の凡例" xmlns="http://www.w3.org/2000/svg">
+      <title>早見表の凡例</title>
+      <rect x="20" y="18" width="14" height="24" fill="#4F46E5" opacity=".38"/>
+      <text x="40" y="35" font-size="12" fill="#3A32B0" font-weight="700">低</text>
+      <rect x="86" y="18" width="14" height="24" fill="#4F46E5" opacity=".65"/>
+      <text x="106" y="35" font-size="12" fill="#3A32B0" font-weight="700">中</text>
+      <rect x="152" y="18" width="14" height="24" fill="#4F46E5" opacity=".9"/>
+      <text x="172" y="35" font-size="12" fill="#3A32B0" font-weight="700">高</text>
+      <text x="216" y="35" font-size="14" fill="#E11D48" font-weight="700">◎</text>
+      <text x="232" y="35" font-size="12" fill="#B01238" font-weight="700">とても強い</text>
+      <text x="336" y="35" font-size="14" fill="#3A32B0" font-weight="700">△</text>
+      <text x="352" y="35" font-size="12" fill="#3A32B0" font-weight="700">条件付き</text>
+    </svg>
+  </figure>
+  <div class="cmp">
+    <div class="cmp-row head">
+      <div class="cmp-cell k">指標</div>
+      <div class="cmp-cell">アフィリ</div>
+      <div class="cmp-cell">販売</div>
+      <div class="cmp-cell">代行</div>
+    </div>
+    <div class="cmp-row">
+      <div class="cmp-cell k">初期費用</div>
+      <div class="cmp-cell"><span class="badge low">低</span></div>
+      <div class="cmp-cell"><span class="badge low">低</span></div>
+      <div class="cmp-cell"><span class="badge low">ほぼ0</span></div>
+    </div>
+    <div class="cmp-row">
+      <div class="cmp-cell k">即金性</div>
+      <div class="cmp-cell"><span class="badge mid">△</span></div>
+      <div class="cmp-cell"><span class="badge mid">△</span></div>
+      <div class="cmp-cell"><span class="badge hi">◎</span></div>
+    </div>
+    <div class="cmp-row">
+      <div class="cmp-cell k">収益上限</div>
+      <div class="cmp-cell"><span class="badge hi">高</span></div>
+      <div class="cmp-cell"><span class="badge hi">高</span></div>
+      <div class="cmp-cell"><span class="badge mid">中</span></div>
+    </div>
+    <div class="cmp-row">
+      <div class="cmp-cell k">難易度</div>
+      <div class="cmp-cell"><span class="badge mid">中</span></div>
+      <div class="cmp-cell"><span class="badge mid">中</span></div>
+      <div class="cmp-cell"><span class="badge low">低〜中</span></div>
+    </div>
+    <div class="cmp-row">
+      <div class="cmp-cell k">AI活用度</div>
+      <div class="cmp-cell"><span class="badge hi">高</span></div>
+      <div class="cmp-cell"><span class="badge hi">高</span></div>
+      <div class="cmp-cell"><span class="badge mid">中〜高</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ 収益タイプ整理 ============ -->
+<section class="block reveal">
+  <p class="eyebrow">タイプで整理</p>
+  <h3 class="h-sec">収益タイプ整理</h3>
+  <p class="body-p">3つは<wbr>稼ぎ方のタイプが<wbr>ちがいます。<wbr>組み合わせると<wbr>強くなります。</p>
+  <figure class="fig">
+    <svg viewBox="0 0 452 320" role="img" aria-label="フロー・ストック・ハイブリッドの三角相関" xmlns="http://www.w3.org/2000/svg">
+      <title>3副業の収益タイプ相関</title>
+      <polygon points="226,50 60,270 392,270" fill="none" stroke="#4F46E5" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <g>
+        <circle cx="226" cy="50" r="34" fill="#4F46E5"/>
+        <text x="226" y="46" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">ハイブリッド</text>
+        <text x="226" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">アフィリ</text>
+      </g>
+      <g>
+        <circle cx="60" cy="270" r="34" fill="#4F46E5"/>
+        <text x="60" y="266" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">ストック</text>
+        <text x="60" y="284" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">販売</text>
+      </g>
+      <g>
+        <circle cx="392" cy="270" r="34" fill="#E11D48"/>
+        <text x="392" y="266" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">フロー</text>
+        <text x="392" y="284" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">代行</text>
+      </g>
+      <rect x="126" y="150" width="200" height="60" rx="12" fill="#ECEBFB" stroke="#4F46E5" stroke-width="1.4"/>
+      <text x="226" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#3A32B0">まず1つ</text>
+      <text x="226" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="#3A32B0">→慣れたら掛け合わせ</text>
+    </svg>
+    <figcaption>フロー×<wbr>ストック×<wbr>ハイブリッド</figcaption>
+  </figure>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ FAQ ============ -->
+<section class="block reveal" id="faq">
+  <p class="eyebrow">FAQ</p>
+  <h3 class="h-sec">よくある質問</h3>
+  <details class="faq">
+    <summary><span class="q">Q</span><span class="qt">どれから<wbr>始めれば<wbr>いいですか？</span><span class="mk">+</span></summary>
+    <div class="a">今月<wbr>現金がほしいなら<wbr>代行、<wbr>コツコツ<wbr>資産化したいなら<wbr>アフィリや<wbr>販売が<wbr>向いています。</div>
+  </details>
+  <details class="faq">
+    <summary><span class="q">Q</span><span class="qt">AIがあれば<wbr>未経験でも<wbr>できますか？</span><span class="mk">+</span></summary>
+    <div class="a">作業は<wbr>速くなります。<wbr>ただし、<wbr>発信する<wbr>テーマや<wbr>商品を<wbr>選ぶのは<wbr>あなた自身です。</div>
+  </details>
+  <details class="faq">
+    <summary><span class="q">Q</span><span class="qt">顔出しは<wbr>必要ですか？</span><span class="mk">+</span></summary>
+    <div class="a">ショート動画も<wbr>アフィリも、<wbr>顔を出さずに<wbr>進める方法が<wbr>あります。</div>
+  </details>
+  <details class="faq">
+    <summary><span class="q">Q</span><span class="qt">どれくらいで<wbr>成果が<wbr>出ますか？</span><span class="mk">+</span></summary>
+    <div class="a">個人差が<wbr>大きく、<wbr>期間の断定は<wbr>できません。<wbr>続けた人ほど<wbr>有利になります。</div>
+  </details>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ おやくそく・免責 ============ -->
+<section class="block reveal">
+  <p class="eyebrow">おやくそく</p>
+  <h3 class="h-sec">免責事項</h3>
+  <div class="caution">
+    <div class="caution-fig">
+      <svg viewBox="0 0 320 110" role="img" aria-label="免責事項のチェックリスト" xmlns="http://www.w3.org/2000/svg">
+        <title>おやくそくチェック</title>
+        <g transform="translate(20,15)">
+          <rect x="0" y="0" width="22" height="22" rx="5" fill="#4F46E5"/>
+          <path d="M5,11 L10,16 L18,7" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+          <line x1="34" y1="11" x2="240" y2="11" stroke="#E4E1DA"/>
+        </g>
+        <g transform="translate(20,50)">
+          <rect x="0" y="0" width="22" height="22" rx="5" fill="#4F46E5"/>
+          <path d="M5,11 L10,16 L18,7" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+          <line x1="34" y1="11" x2="180" y2="11" stroke="#E4E1DA"/>
+        </g>
+        <g transform="translate(20,85)">
+          <rect x="0" y="0" width="22" height="22" rx="5" fill="#4F46E5"/>
+          <path d="M5,11 L10,16 L18,7" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+          <line x1="34" y1="11" x2="260" y2="11" stroke="#E4E1DA"/>
+        </g>
+      </svg>
+    </div>
+    <ul class="caution-list">
+      <li><span class="cli">1</span><span class="clt">本特典は<wbr>情報提供です。<wbr>成果を<wbr>保証する<wbr>ものではありません。</span></li>
+      <li><span class="cli">2</span><span class="clt">結果には<wbr>個人差が<wbr>あります。</span></li>
+      <li><span class="cli">3</span><span class="clt">記載は<wbr>2026年7月時点の<wbr>情報です。<wbr>各プラットフォームの<wbr>最新の規約を<wbr>ご確認ください。</span></li>
+    </ul>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ CTA ============ -->
+<section class="block reveal">
+  <div class="cta">
+    <p class="cta-t">あなたに合う副業を、<wbr>実践へ。</p>
+    <p class="cta-p">「具体的な<wbr>手順を<wbr>知りたい」という方へ。<wbr>次の一歩を<wbr>こちらで<wbr>お届けしています。</p>
+    <div class="cta-fig">
+      <svg viewBox="0 0 200 80" role="img" aria-label="プロフィールからリンクへの導線" xmlns="http://www.w3.org/2000/svg">
+        <title>プロフィール→リンク</title>
+        <circle cx="40" cy="40" r="22" fill="#FFFFFF" stroke="#E11D48" stroke-width="2"/>
+        <circle cx="40" cy="35" r="7" fill="#E11D48"/>
+        <path d="M28,54 A14,14 0 0 1 52,54" fill="#E11D48"/>
+        <path d="M70,40 L128,40" stroke="#E11D48" stroke-width="2" stroke-dasharray="4 3"/>
+        <path d="M124,34 L134,40 L124,46 Z" fill="#E11D48"/>
+        <rect x="140" y="24" width="50" height="32" rx="16" fill="#E11D48"/>
+        <text x="165" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">リンク</text>
+      </svg>
+    </div>
+    <a class="cta-btn" href="#">くわしく見る</a>
+    <span class="cta-name">発信者名：<wbr>（プレースホルダ）</span>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 ／ 本資料は<wbr>情報提供を<wbr>目的としたものであり、<wbr>特定の成果を<wbr>保証しません。<wbr>数値は<wbr>すべて目安です。</p>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  var p = document.getElementById('prog');
+  function upd(){
+    var h = document.documentElement;
+    var st = h.scrollTop || document.body.scrollTop;
+    var sh = (h.scrollHeight - h.clientHeight) || 1;
+    var v = Math.max(0, Math.min(100, (st / sh) * 100));
+    if(p) p.style.width = v + '%';
+  }
+  window.addEventListener('scroll', upd, {passive:true});
+  window.addEventListener('resize', upd);
+  upd();
+
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.reveal');
+  if(reduce || !('IntersectionObserver' in window)){
+    els.forEach(function(el){ el.classList.add('is-in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('is-in');
+        io.unobserve(e.target);
+      }
+    });
+  }, {rootMargin: '0px', threshold: 0.12});
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
+
+</body>
+</html>
